@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <p>Xưởng Nâu <a href="/dang-ky">Đăng ký</a></p>
+    <p>Xưởng Nâu <a href="#dang-ky">Đăng ký</a></p>
     <h1>Chụp ảnh phố</h1>
     <img src="./images/cam.svg" alt="Hình ảnh máy ảnh" width="300">
     <p>Ánh sáng và góc máy. <strong>Chỉ còn 8 chỗ.</strong></p>
@@ -35,23 +35,23 @@
         </tbody>
     </table>
     <h2 id="dang-ky">Đăng ký</h2>
-    <form action="/dang-ky" method="post">
-    <p>
-        <label for="ten">Họ tên</label>
-        <input type="text" id="ten" name="ho-ten" required>
-    </p>
-    <p>
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-    </p>
-    <p>
-        <label for="ca">Ca học</label>
-        <select id="ca" name="ca">
-            <option value="sang">Sáng</option>
-            <option value="chieu">Chiều</option>
-        </select>
-    </p>
-    <button type="submit" id="giu-cho">Giữ chỗ</button>
+    <form action="#dang-ky" method="post">
+        <p>
+            <label for="ten">Họ tên</label>
+            <input type="text" id="ten" name="ho-ten" required>
+        </p>
+        <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="ca">Ca học</label>
+            <select id="ca" name="ca">
+                <option value="sang">Sáng</option>
+                <option value="chieu">Chiều</option>
+            </select>
+        </p>
+        <button type="submit" id="giu-cho">Giữ chỗ</button>
     </form>
     <p>Liên hệ Xưởng Nâu tại sảnh B.</p>
 </body>
